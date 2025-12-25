@@ -1,0 +1,32 @@
+
+
+table {
+  border-style: solid;
+  border-width: 1px;
+  border-color: orange;
+}
+
+
+
+
+ruby { ruby-position: under; }
+
+
+u {
+  text-decoration-color: orange;
+}
+
+
+.doubleUnderline {
+    text-decoration:underline;
+    border-bottom: 1px solid orange;
+    text-decoration-color: orange;
+}
+
+s {
+  text-decoration-color: orange;
+}
+
+td {
+  padding: 10px;
+}
